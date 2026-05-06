@@ -1,0 +1,473 @@
+{
+  "features": [
+    {
+      "id": 1,
+      "name": "Танцевальность",
+      "minimum": 0.1,
+      "maximum": 0.95,
+      "type": "float"
+    },
+    {
+      "id": 2,
+      "name": "Энергичность",
+      "minimum": 0.1,
+      "maximum": 1,
+      "type": "float"
+    },
+    {
+      "id": 3,
+      "name": "Преобладание речи",
+      "minimum": 0,
+      "maximum": 0.6,
+      "type": "float"
+    },
+    {
+      "id": 4,
+      "name": "Акустичность",
+      "minimum": 0,
+      "maximum": 1,
+      "type": "float"
+    },
+    {
+      "id": 5,
+      "name": "Инструментальность",
+      "minimum": 0,
+      "maximum": 1,
+      "type": "float"
+    },
+    {
+      "id": 6,
+      "name": "Громкость",
+      "minimum": -30,
+      "maximum": -2,
+      "type": "integer"
+    },
+    {
+      "id": 7,
+      "name": "Позитивность",
+      "minimum": 0.1,
+      "maximum": 0.95,
+      "type": "float"
+    },
+    {
+      "id": 8,
+      "name": "Живость",
+      "minimum": 0.1,
+      "maximum": 0.6,
+      "type": "float"
+    },
+    {
+      "id": 9,
+      "name": "Популярность",
+      "minimum": 20,
+      "maximum": 100,
+      "type": "integer"
+    },
+    {
+      "id": 10,
+      "name": "Темп",
+      "minimum": 60,
+      "maximum": 150,
+      "type": "integer"
+    }
+  ],
+  "genres": [
+    {
+      "id": 1,
+      "name": "Классика",
+      "featureIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "featureValues": {
+        "1": {
+          "min": 0.1,
+          "max": 0.3,
+          "type": "float"
+        },
+        "2": {
+          "min": 0.1,
+          "max": 0.3,
+          "type": "float"
+        },
+        "3": {
+          "min": 0,
+          "max": 0.05,
+          "type": "float"
+        },
+        "4": {
+          "min": 0.9,
+          "max": 1,
+          "type": "float"
+        },
+        "5": {
+          "min": 0.9,
+          "max": 1,
+          "type": "float"
+        },
+        "6": {
+          "min": -30,
+          "max": -15,
+          "type": "integer"
+        },
+        "7": {
+          "min": 0.1,
+          "max": 0.4,
+          "type": "float"
+        },
+        "8": {
+          "min": 0.1,
+          "max": 0.4,
+          "type": "float"
+        },
+        "9": {
+          "min": 20,
+          "max": 60,
+          "type": "integer"
+        },
+        "10": {
+          "min": 60,
+          "max": 90,
+          "type": "integer"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Джаз",
+      "featureIds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "featureValues": {
+        "1": {
+          "min": 0.3,
+          "max": 0.55,
+          "type": "float"
+        },
+        "2": {
+          "min": 0.4,
+          "max": 0.6,
+          "type": "float"
+        },
+        "3": {
+          "min": 0.05,
+          "max": 0.1,
+          "type": "float"
+        },
+        "4": {
+          "min": 0.6,
+          "max": 0.9,
+          "type": "float"
+        },
+        "5": {
+          "min": 0.7,
+          "max": 0.95,
+          "type": "float"
+        },
+        "6": {
+          "min": -20,
+          "max": -10,
+          "type": "integer"
+        },
+        "7": {
+          "min": 0.4,
+          "max": 0.7,
+          "type": "float"
+        },
+        "8": {
+          "min": 0.3,
+          "max": 0.6,
+          "type": "float"
+        },
+        "9": {
+          "min": 30,
+          "max": 70,
+          "type": "integer"
+        },
+        "10": {
+          "min": 80,
+          "max": 130,
+          "type": "integer"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Хип-хоп",
+      "featureIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "featureValues": {
+        "1": {
+          "min": 0.6,
+          "max": 0.8,
+          "type": "float"
+        },
+        "2": {
+          "min": 0.6,
+          "max": 0.8,
+          "type": "float"
+        },
+        "3": {
+          "min": 0.3,
+          "max": 0.6,
+          "type": "float"
+        },
+        "4": {
+          "min": 0.05,
+          "max": 0.2,
+          "type": "float"
+        },
+        "5": {
+          "min": 0,
+          "max": 0.1,
+          "type": "float"
+        },
+        "6": {
+          "min": -8,
+          "max": -4,
+          "type": "integer"
+        },
+        "7": {
+          "min": 0.4,
+          "max": 0.7,
+          "type": "float"
+        },
+        "8": {
+          "min": 0.2,
+          "max": 0.4,
+          "type": "float"
+        },
+        "9": {
+          "min": 50,
+          "max": 90,
+          "type": "integer"
+        },
+        "10": {
+          "min": 80,
+          "max": 110,
+          "type": "integer"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Поп",
+      "featureIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "featureValues": {
+        "1": {
+          "min": 0.7,
+          "max": 0.9,
+          "type": "float"
+        },
+        "2": {
+          "min": 0.6,
+          "max": 0.75,
+          "type": "float"
+        },
+        "3": {
+          "min": 0.03,
+          "max": 0.1,
+          "type": "float"
+        },
+        "4": {
+          "min": 0.2,
+          "max": 0.4,
+          "type": "float"
+        },
+        "5": {
+          "min": 0.05,
+          "max": 0.15,
+          "type": "float"
+        },
+        "6": {
+          "min": -8,
+          "max": -5,
+          "type": "integer"
+        },
+        "7": {
+          "min": 0.6,
+          "max": 0.9,
+          "type": "float"
+        },
+        "8": {
+          "min": 0.1,
+          "max": 0.3,
+          "type": "float"
+        },
+        "9": {
+          "min": 70,
+          "max": 100,
+          "type": "integer"
+        },
+        "10": {
+          "min": 100,
+          "max": 130,
+          "type": "integer"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Рок",
+      "featureIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "featureValues": {
+        "1": {
+          "min": 0.5,
+          "max": 0.65,
+          "type": "float"
+        },
+        "2": {
+          "min": 0.75,
+          "max": 0.95,
+          "type": "float"
+        },
+        "3": {
+          "min": 0.02,
+          "max": 0.08,
+          "type": "float"
+        },
+        "4": {
+          "min": 0.1,
+          "max": 0.3,
+          "type": "float"
+        },
+        "5": {
+          "min": 0.15,
+          "max": 0.35,
+          "type": "float"
+        },
+        "6": {
+          "min": -7,
+          "max": -3,
+          "type": "integer"
+        },
+        "7": {
+          "min": 0.5,
+          "max": 0.7,
+          "type": "float"
+        },
+        "8": {
+          "min": 0.2,
+          "max": 0.4,
+          "type": "float"
+        },
+        "9": {
+          "min": 50,
+          "max": 80,
+          "type": "integer"
+        },
+        "10": {
+          "min": 110,
+          "max": 150,
+          "type": "integer"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "Электронная",
+      "featureIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "featureValues": {
+        "1": {
+          "min": 0.8,
+          "max": 0.95,
+          "type": "float"
+        },
+        "2": {
+          "min": 0.85,
+          "max": 1,
+          "type": "float"
+        },
+        "3": {
+          "min": 0,
+          "max": 0.05,
+          "type": "float"
+        },
+        "4": {
+          "min": 0,
+          "max": 0.15,
+          "type": "float"
+        },
+        "5": {
+          "min": 0.6,
+          "max": 0.9,
+          "type": "float"
+        },
+        "6": {
+          "min": -6,
+          "max": -2,
+          "type": "integer"
+        },
+        "7": {
+          "min": 0.7,
+          "max": 0.95,
+          "type": "float"
+        },
+        "8": {
+          "min": 0.1,
+          "max": 0.3,
+          "type": "float"
+        },
+        "9": {
+          "min": 40,
+          "max": 80,
+          "type": "integer"
+        },
+        "10": {
+          "min": 120,
+          "max": 140,
+          "type": "integer"
+        }
+      }
+    }
+  ]
+}

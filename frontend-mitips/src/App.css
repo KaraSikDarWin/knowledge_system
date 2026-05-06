@@ -1,0 +1,10 @@
+
+.btn {
+  text-align: left;
+}
+
+.btn:hover {
+  transform: translateX(3px);
+  transition: 0.2s;
+}
+
